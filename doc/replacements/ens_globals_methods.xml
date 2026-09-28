@@ -117,8 +117,6 @@ Example:
         b'kg/m\\xc2\\xb3'
 
 
-See also:
-    `EnSight units &lt;https://nexusdemo.ensight.com/docs/python/html/Python.html?ENS_UNITSSchema.html&gt;`_
 
 </description>
 </override>
@@ -190,8 +188,6 @@ Example:
         ('Unknown', 'From first loaded case', False, {'A': '', 'D': '', 'I': '', 'K': '', 'M': '', 'L': '', 'Q': '', 'T': ''})
 
 
-See also:
-    `EnSight units &lt;https://nexusdemo.ensight.com/docs/python/html/Python.html?ENS_UNITSSchema.html&gt;`_
 
 </description>
 </override>
@@ -241,9 +237,6 @@ Returns:
     A string describing the dimensionality of the variable.
 
 
-See also:
-    `EnSight units &lt;https://nexusdemo.ensight.com/docs/python/html/Python.html?ENS_UNITSSchema.html&gt;`_
-
 </description>
 </override>
 
@@ -290,8 +283,6 @@ Examples:
         (35.31466672148858, 0.0)
 
 
-See also:
-    `EnSight units &lt;https://nexusdemo.ensight.com/docs/python/html/Python.html?ENS_UNITSSchema.html&gt;`_
 
 </description>
 </override>
