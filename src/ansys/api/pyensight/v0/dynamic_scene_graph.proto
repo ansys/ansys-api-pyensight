@@ -342,7 +342,6 @@ message UpdatePart {
 // The attributes are open for various uses, but several attribute key values have already been
 // defined:
 //
-// [EnSight Units]: https://nexusdemo.ensight.com/docs/python/html/ENS_UNITSSchema.html#TOC-ENS_UNITS_SYSTEM "EnSight Units System"
 //
 // Attribute | Value
 // --------- | -----
@@ -421,7 +420,6 @@ message VariableLevel {
 // The attributes are open for various uses, but several attribute key values have already been
 // defined:
 //
-// [EnSight Units]: https://nexusdemo.ensight.com/docs/python/html/ENS_UNITSSchema.html#TOC-ENS_UNITS_SYSTEM "EnSight Units System"
 //
 // Attribute | Value
 // --------- | -----

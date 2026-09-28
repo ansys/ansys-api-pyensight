@@ -117,7 +117,6 @@ Basic schema:
 						The syntax:  [L,M]@b  looks at the value of parameter 'b' (second parameter) as an integer and
 						selects one of the dimensions in the list.  In the example, if the second parameter is 1, the
 						unit dimension will be 'M'.  Finally, '*' is unknown and '/' is dimensionless.
-		               (ref: https://nexusdemo.ensight.com/docs/python/html/Python.html?ENS_UNITSSchema.html)
         <type name="TYPENAME"/>  <- the result is of the type named TYPENAME (ref: <types> section)
       </result>
 	  
@@ -126,7 +125,6 @@ Basic schema:
       <param name="PARAMNAME">  <- define a single function parameter
         <description>DESCRIPTION</description>  <- UI description of the parameter
         <dimensions>DIMENSIONS</dimensions>  <- the allowed dimensionality of the parameter.  Note: '*' is any and '/' is dimensionless. 
-		               (ref: https://nexusdemo.ensight.com/docs/python/html/Python.html?ENS_UNITSSchema.html)
         <prompt name="PROMPTNAME"/>  <- UI parameter prompt.  PROMPTNAME is the name of a prompt element (ref: <prompts> section)
         <type name="TYPENAME"/> <- parameter type.  TYPENAME is the name of a type element (ref: <types> section)
       </param>
