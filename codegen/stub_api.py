@@ -26,7 +26,8 @@ UTILS_MAP = {
     'Adr': 'adr',
     'Variables': 'variables',
     'Omniverse': 'omniverse',
-    'Readers': "readers"
+    'Readers': "readers",
+    'Turbosurfaces': "turbosurfaces"
 }
 
 LIST_OF_IMPORTS = [
